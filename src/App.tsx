@@ -1,7 +1,10 @@
+import "./App.css";
+
 export default function App() {
-  return(
-    <div>
-      <h1>hi baska</h1>
-    </div>
-  )
+  return (
+    <main>
+      <h1>jot.</h1>
+      <p>your second brain</p>
+    </main>
+  );
 }

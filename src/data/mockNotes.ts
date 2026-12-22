@@ -15,7 +15,7 @@ export const mockNotes: Note[] = [
     content: "Something golf related",
     tag: "Ideas",
     isPinned: true,
-    createdAt: "2026-12-21T12:00:00.0002",
+    createdAt: "2026-12-18T12:00:00.0002",
   },
   {
     id: "3",
@@ -23,7 +23,7 @@ export const mockNotes: Note[] = [
     content: "save money, allocate fun money",
     tag: "Personal",
     isPinned: false,
-    createdAt: "2026-12-21T12:00:00.0002",
+    createdAt: "2026-12-26T12:00:00.0002",
   },
   {
     id: "4",
@@ -31,7 +31,7 @@ export const mockNotes: Note[] = [
     content: "apply to jobs and grad school",
     tag: "Work",
     isPinned: false,
-    createdAt: "2026-12-21T12:00:00.0002",
+    createdAt: "2026-12-15T12:00:00.0002",
   },
   {
     id: "5",
@@ -39,6 +39,6 @@ export const mockNotes: Note[] = [
     content: "Look at some more fits for going out with Amelia",
     tag: null,
     isPinned: false,
-    createdAt: "2026-12-21T12:00:00.0002",
+    createdAt: "2026-12-27T12:00:00.0002",
   },
 ];

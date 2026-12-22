@@ -4,7 +4,7 @@ export type Note = {
   id: string,
   title: string,
   content: string,
-  tag: Tag,
+  tag: Tag | null,
   isPinned: boolean,
   createdAt: string
 };

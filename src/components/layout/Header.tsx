@@ -2,7 +2,7 @@ import "./Header.css"
 
 export default function Header() {
   return(
-    <main>
+    <main className="header-layout">
       Insert Header Here
     </main>
   )

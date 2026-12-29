@@ -9,3 +9,7 @@
   flex-direction: column;
   min-width: 0;
 }
+
+.page-content {
+  margin: 8px 32px;
+}

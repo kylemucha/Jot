@@ -1,6 +1,7 @@
 import Sidebar from "./Sidebar";
 import Header from "./Header";
 import "./AppLayout.css";
+import { Outlet } from "react-router-dom";
 
 export default function AppLayout() {
   return (
@@ -9,8 +10,7 @@ export default function AppLayout() {
       <div className="main-layout">
         <Header />
         <main className="page-content">
-          <h1>Overview</h1>
-          <p>your second brain</p>
+          <Outlet />
         </main>
       </div>
     </div>

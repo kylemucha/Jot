@@ -1,6 +1,33 @@
 .sidebar-layout {
+  display: flex;
+  flex-direction: column;
   width: 240px;
   flex-shrink: 0;
   background-color: var(--color-sidebar);
-  padding: 24px;
+  padding: 24px 32px;
+  gap: 10px;
+}
+
+.nav-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-link {
+  display: flex;
+  padding: 16px;
+  gap: 12px;
+  height: 48px;
+  width: 232px;
+}
+
+.nav-link.active {
+  display: flex;
+  padding: 16px;
+  gap: 12px;
+  height: 48px;
+  width: auto;
+  background-color: var(--color-selected);
+  border-radius: 12px;
 }

@@ -11,7 +11,7 @@ import { LayoutDashboard, Notebook, ListTodo, Pin } from "lucide-react";
       icon: LayoutDashboard,
     },
     {
-      label: "All Notes",
+      label: "Notes",
       path: "/notes",
       icon: Notebook,
     },
